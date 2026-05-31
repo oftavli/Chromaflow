@@ -35,41 +35,15 @@ $$V_{inj}(C) = F \times \sum_{i=0}^{n-1} (T_{i+1} - T_i) \times \frac{P_i(C) + P
 
 ---
 
-### 🚀 GitHub Pages ve Kişisel Domain Entegrasyonu
+### 🚀 Nasıl Çalıştırılır?
 
-Bu aracı GitHub'da barındırıp kişisel alan adınıza bağlamak son derece kolaydır. Aşağıdaki iki yöntemden birini tercih edebilirsiniz:
+Chromaflow tamamen istemci tarafında (client-side) çalışan, sunucusuz bir uygulamadır. Çalıştırmak için herhangi bir kurulum veya bağımlılık gerekmez:
 
-#### Yöntem 1: GitHub Pages ile Doğrudan Subdomain Kullanımı (Önerilen)
-Uygulamayı doğrudan `hplc.oftavli.com` (veya kendi alan adınızla `hplc.alanadiniz.com`) gibi bir adreste çalıştırmak için:
-
-1. **GitHub Deposu Oluşturun**:
-   - GitHub hesabınızda **`Chromaflow`** adında yeni bir genel (public) depo oluşturun.
-   - Bu dizindeki `index.html`, `style.css`, `app.js` ve `README.md` dosyalarını depoya yükleyin (push).
-2. **GitHub Pages'i Aktif Edin**:
-   - Depo sayfasında **Settings (Ayarlar) > Pages** sekmesine gidin.
-   - **Build and deployment** kısmından `Deploy from a branch` seçip branch'i `main` yapın, klasörü `/ (root)` seçip **Save** butonuna tıklayın.
-3. **Kişisel Domain Yönlendirmesi (DNS CNAME Kaydı)**:
-   - Alan adı sağlayıcınızın (GoDaddy, Namecheap vb.) DNS yönetim paneline gidin.
-   - Yeni bir **CNAME** kaydı ekleyin:
-     - **Host/Name**: `hplc` (veya istediğiniz alt alan adı)
-     - **Value/Target**: **`oftavli.github.io`**
-     - **TTL**: Otomatik veya 3600.
-4. **GitHub'da Özel Alan Adını Tanımlama**:
-   - GitHub Pages ayarlarındaki **Custom domain** kutusuna kendi alan adınızı (Örn: `hplc.oftavli.com`) yazıp kaydedin.
-   - **Enforce HTTPS** seçeneğini işaretleyin. Artık aracınız tamamen size ait özel adreste yayındadır!
-
-#### Yöntem 2: iframe ile Mevcut Kişisel Sitenizin İçine Gömme
-Eğer halihazırda kurulu bir kişisel web siteniz (WordPress, portföy sitesi vb.) varsa, aracı sitenizin herhangi bir sayfasına gömmek için:
-
-1. Deponuzu yukarıdaki 1. ve 2. adımları izleyerek normal **`oftavli.github.io/Chromaflow/`** adresinde yayınlayın.
-2. Kişisel web sitenizin kod editörüne giderek aracın görünmesini istediğiniz yere şu premium `iframe` kodunu yerleştirin:
-
-```html
-<iframe src="https://oftavli.github.io/Chromaflow/" 
-        style="width: 100%; height: 850px; border: none; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.15);" 
-        allowfullscreen>
-</iframe>
-```
+1. Bu depoyu bilgisayarınıza indirin veya klonlayın:
+   ```bash
+   git clone https://github.com/oftavli/Chromaflow.git
+   ```
+2. Klasör içerisindeki **`index.html`** dosyasına çift tıklayarak tarayıcınızda anında kullanmaya başlayın!
 
 ---
 
@@ -88,32 +62,12 @@ Chromaflow is a premium, responsive, and interactive web tool designed to calcul
 
 ---
 
-### 🚀 Hosting on GitHub Pages & Custom Domains
+### 🚀 How to Run
 
-#### Option 1: Dedicated Subdomain (CNAME)
-To host the tool directly under `hplc.yourdomain.com` (or `hplc.oftavli.com` as an example):
+Chromaflow is a serverless, client-side application. No package installations or complex environment setups are required:
 
-1. **Create Repository**:
-   - Create a public repo named **`Chromaflow`** on GitHub.
-   - Upload `index.html`, `style.css`, `app.js`, and `README.md`.
-2. **Enable GitHub Pages**:
-   - Go to **Settings > Pages** in your repository.
-   - Set deployment source to `Deploy from a branch`, choose **`main`** branch and `/ (root)` folder. Save it.
-3. **Configure DNS CNAME Record**:
-   - Go to your Domain Registrar's DNS panel.
-   - Add a new **CNAME** record:
-     - **Host/Name**: `hplc`
-     - **Value/Target**: **`oftavli.github.io`**
-4. **Link in GitHub**:
-   - Under GitHub Pages Settings, enter your custom subdomain (e.g., `hplc.oftavli.com`) in **Custom domain** and save.
-   - Toggle **Enforce HTTPS**.
-
-#### Option 2: Embed via iframe
-To integrate this tool directly into your existing personal website or blog:
-
-```html
-<iframe src="https://oftavli.github.io/Chromaflow/" 
-        style="width: 100%; height: 850px; border: none; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.15);" 
-        allowfullscreen>
-</iframe>
-```
+1. Clone or download the repository to your local machine:
+   ```bash
+   git clone https://github.com/oftavli/Chromaflow.git
+   ```
+2. Double-click the **`index.html`** file inside the folder to open and use the application instantly in any web browser!
